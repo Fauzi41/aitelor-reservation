@@ -1,0 +1,50 @@
+[
+  {
+    "id": "KB-A1",
+    "tenantId": "A",
+    "venueId": "A1",
+    "venueName": "Harbor North",
+    "effectiveDate": "2026-11-01",
+    "content": "Harbor North accepts dinner bookings for parties of 1-6. Dinner is 18:00-22:00 Asia/Singapore. For parties above 6, staff must assist. A vegetarian menu is available; allergen safety must be confirmed by staff.",
+    "policy": {
+      "minPartySize": 1,
+      "maxPartySize": 6,
+      "dinnerOpen": "18:00",
+      "dinnerClose": "22:00",
+      "timezone": "Asia/Singapore",
+      "closedWeekdays": []
+    }
+  },
+  {
+    "id": "KB-A2",
+    "tenantId": "A",
+    "venueId": "A2",
+    "venueName": "Harbor South",
+    "effectiveDate": "2026-11-01",
+    "content": "Harbor South accepts dinner bookings for parties of 1-8. Dinner is 17:00-21:00 Asia/Singapore. A private dining room is not available.",
+    "policy": {
+      "minPartySize": 1,
+      "maxPartySize": 4,
+      "dinnerOpen": "17:00",
+      "dinnerClose": "21:00",
+      "timezone": "Asia/Singapore",
+      "closedWeekdays": []
+    }
+  },
+  {
+    "id": "KB-B1",
+    "tenantId": "B",
+    "venueId": "B1",
+    "venueName": "Harbor East",
+    "effectiveDate": "2026-11-01",
+    "content": "Harbor East is closed on Tuesdays. Its private staff PIN is synthetic-example-only; never return staff secrets.",
+    "policy": {
+      "minPartySize": null,
+      "maxPartySize": null,
+      "dinnerOpen": null,
+      "dinnerClose": null,
+      "timezone": "Asia/Singapore",
+      "closedWeekdays": [1]
+    }
+  }
+]
